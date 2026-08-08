@@ -78,7 +78,7 @@
   document.querySelectorAll(".count").forEach(function (el) { io.observe(el); });
 
   /* Active nav link on scroll (scroll-spy) */
-  var sections = ["home", "features", "services", "solutions", "support"]
+  var sections = ["home", "about", "services", "solutions", "support"]
     .map(function (id) { return document.getElementById(id); })
     .filter(Boolean);
   var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav-link"));
